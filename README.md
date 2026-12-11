@@ -16,26 +16,24 @@ An end-to-end American Sign Language (ASL) learning, real-time gesture evaluatio
 
 ## System Architecture
 
-~~~text
-[ React.js + Tailwind CSS Frontend ]  <── Web Speech API Voice Coaching & Assistive UI
-                │
-                │ HTTPS / WebSockets (38 ms P95 Latency)
-                ▼
-         [ Nginx Reverse Proxy ]
-                │
-                ▼
-       [ FastAPI API Gateway ]  ──► JWT / OAuth2 RBAC (Learner, Instructor, Trainer, Admin)
-          │               │
-          ▼               ▼
- [ CV & ML Pipeline ]   [ Assessment & Analytics Engine ]
- • OpenCV + MediaPipe     • Stateful 26-letter ASL session tracker
-   (3D Hands & Pose)      • 80%+ auto-advance evaluation loop
- • scikit-learn RF        • 5-factor Pandas/NumPy weighted scoring
-   gesture classifier     • ReportLab PDF certs + CSV reports
-                                      │
-                                      ▼
-                               [ MySQL Database ]
-~~~
+    [ React.js + Tailwind CSS Frontend ]  ◄── Web Speech API Voice Coaching & Assistive UI
+                    │
+                    │ HTTPS / WebSockets (38 ms P95 Latency)
+                    ▼
+             [ Nginx Reverse Proxy ]
+                    │
+                    ▼
+           [ FastAPI API Gateway ]  ──► JWT / OAuth2 RBAC (Learner, Instructor, Trainer, Admin)
+              │               │
+              ▼               ▼
+     [ CV & ML Pipeline ]   [ Assessment & Analytics Engine ]
+     - OpenCV + MediaPipe     - Stateful 26-letter ASL session tracker
+       (3D Hands & Pose)      - 80%+ auto-advance evaluation loop
+     - scikit-learn RF        - 5-factor Pandas/NumPy weighted scoring
+       gesture classifier     - ReportLab PDF certs + CSV reports
+                                          │
+                                          ▼
+                                   [ MySQL Database ]
 
 ---
 
@@ -63,18 +61,16 @@ An end-to-end American Sign Language (ASL) learning, real-time gesture evaluatio
 
 ## Repository Structure
 
-~~~text
-Sign-Language-Learning-Assessment-Platform/
-├── backend/            # FastAPI API gateway, auth, assessment engine & WebSockets
-├── frontend/           # React.js + Tailwind CSS web portals & assistive UI
-├── ml/models/          # Trained gesture classification models
-├── preprocessing/      # Landmark extraction & dataset preprocessing scripts
-├── experiments/        # Model training & evaluation runs
-├── scripts/            # Utility & setup scripts
-├── Dockerfile          # Service container build definition
-├── docker-compose.yml  # Multi-container orchestration
-└── nginx.conf          # Reverse proxy configuration
-~~~
+    Sign-Language-Learning-Assessment-Platform/
+    ├── backend/            # FastAPI API gateway, auth, assessment engine & WebSockets
+    ├── frontend/           # React.js + Tailwind CSS web portals & assistive UI
+    ├── ml/models/          # Trained gesture classification models
+    ├── preprocessing/      # Landmark extraction & dataset preprocessing scripts
+    ├── experiments/        # Model training & evaluation runs
+    ├── scripts/            # Utility & setup scripts
+    ├── Dockerfile          # Service container build definition
+    ├── docker-compose.yml  # Multi-container orchestration
+    └── nginx.conf          # Reverse proxy configuration
 
 ---
 
@@ -86,7 +82,6 @@ Sign-Language-Learning-Assessment-Platform/
    `cd Sign-Language-Learning-Assessment-Platform`
 3. **Configure environment variables** *(MySQL & JWT settings as needed)*, then **build and start all services:**
    `docker compose up --build`
-~~~
 
 ---
 
