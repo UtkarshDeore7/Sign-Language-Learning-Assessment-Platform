@@ -75,6 +75,7 @@ An end-to-end American Sign Language (ASL) learning, real-time gesture evaluatio
 
     Sign-Language-Learning-Assessment-Platform/
     ├── backend/            # FastAPI API gateway, auth, assessment engine & WebSockets
+    ├── docs/               # Platform UI screenshots
     ├── frontend/           # React.js + Tailwind CSS web portals & assistive UI
     ├── ml/models/          # Trained gesture classification models
     ├── preprocessing/      # Landmark extraction & dataset preprocessing scripts
