@@ -80,15 +80,12 @@ Sign-Language-Learning-Assessment-Platform/
 
 ## Quick Start (Docker)
 
-~~~bash
-# 1. Clone the repository
-git clone https://github.com/UtkarshDeore7/Sign-Language-Learning-Assessment-Platform.git
-cd Sign-Language-Learning-Assessment-Platform
-
-# 2. Configure environment variables (database / JWT settings as needed)
-
-# 3. Build and launch all services
-docker compose up --build
+1. **Clone the repository:**
+   `git clone https://github.com/UtkarshDeore7/Sign-Language-Learning-Assessment-Platform.git`
+2. **Navigate into the project folder:**
+   `cd Sign-Language-Learning-Assessment-Platform`
+3. **Configure environment variables** *(MySQL & JWT settings as needed)*, then **build and start all services:**
+   `docker compose up --build`
 ~~~
 
 ---
