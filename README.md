@@ -16,7 +16,7 @@ An end-to-end American Sign Language (ASL) learning, real-time gesture evaluatio
 
 ## System Architecture
 
-```text
+~~~text
 [ React.js + Tailwind CSS Frontend ]  <── Web Speech API Voice Coaching & Assistive UI
                 │
                 │ HTTPS / WebSockets (38 ms P95 Latency)
@@ -35,7 +35,7 @@ An end-to-end American Sign Language (ASL) learning, real-time gesture evaluatio
                                       │
                                       ▼
                                [ MySQL Database ]
-```
+~~~
 
 ---
 
@@ -63,7 +63,7 @@ An end-to-end American Sign Language (ASL) learning, real-time gesture evaluatio
 
 ## Repository Structure
 
-```text
+~~~text
 Sign-Language-Learning-Assessment-Platform/
 ├── backend/            # FastAPI API gateway, auth, assessment engine & WebSockets
 ├── frontend/           # React.js + Tailwind CSS web portals & assistive UI
@@ -74,22 +74,22 @@ Sign-Language-Learning-Assessment-Platform/
 ├── Dockerfile          # Service container build definition
 ├── docker-compose.yml  # Multi-container orchestration
 └── nginx.conf          # Reverse proxy configuration
-```
+~~~
 
 ---
 
 ## Quick Start (Docker)
 
-```bash
+~~~bash
 # 1. Clone the repository
-git clone [https://github.com/UtkarshDeore7/Sign-Language-Learning-Assessment-Platform.git](https://github.com/UtkarshDeore7/Sign-Language-Learning-Assessment-Platform.git)
+git clone https://github.com/UtkarshDeore7/Sign-Language-Learning-Assessment-Platform.git
 cd Sign-Language-Learning-Assessment-Platform
 
 # 2. Configure environment variables (database / JWT settings as needed)
 
 # 3. Build and launch all services
 docker compose up --build
-```
+~~~
 
 ---
 
