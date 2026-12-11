@@ -14,6 +14,18 @@ An end-to-end American Sign Language (ASL) learning, real-time gesture evaluatio
 
 ---
 
+## Platform Preview
+
+| Landing Page | Admin Control Center (38 ms P95 Telemetry) |
+| :---: | :---: |
+| ![Landing Page](./docs/signlingo_landing.png) | ![Admin Portal](./docs/signlingo_admin_portal.png) |
+
+| Learner Dashboard | Accessibility & Assistive Trainer |
+| :---: | :---: |
+| ![Learner Dashboard](./docs/signlingo_learner_dashboard.png) | ![Accessibility Trainer](./docs/signlingo_accessibility_trainer.png) |
+
+---
+
 ## System Architecture
 
     [ React.js + Tailwind CSS Frontend ]  ◄── Web Speech API Voice Coaching & Assistive UI
